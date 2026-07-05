@@ -1,0 +1,6 @@
+# values.yaml
+image:
+  repository: localhost:5000/hello-lab
+  tag: dev
+replicaCount: 2
+
