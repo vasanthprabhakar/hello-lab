@@ -14,7 +14,7 @@ def live():
  
 @app.get("/")
 def index():
-    return jsonify(message="hello from the lab", version=VERSION), 200
+    return jsonify(message="hello v2 from the lab", version=VERSION), 200
  
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=8080)
